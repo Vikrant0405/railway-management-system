@@ -1,0 +1,4 @@
+pyttsx3
+Pillow
+mysql-connector-python
+
